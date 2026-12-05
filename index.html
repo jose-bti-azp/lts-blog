@@ -3,22 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Teva Estrella · Blog d'Astrologia Psicològica</title>
-<meta name="description" content="La Teva Estrella, el blog d'Astrologia Psicològica de la Cristina. Coneix-te a través de la teva carta natal.">
+<!-- seo:start · tools/build.py el substitueix a cada pàgina d'article -->
+<title>La Teva Estrella · Astrologia psicològica en català i carta natal</title>
+<meta name="description" content="La Teva Estrella és el blog d'astrologia psicològica en català de la Cristina. Coneix-te a través de la teva carta natal: un article nou cada dijous.">
+<link rel="canonical" href="https://latevaestrella.cat/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Teva Estrella · Astrologia psicològica en català">
+<meta property="og:description" content="Coneix-te a través de la teva carta natal. Un article nou cada dijous.">
+<meta property="og:url" content="https://latevaestrella.cat/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","@id":"https://latevaestrella.cat/#web","url":"https://latevaestrella.cat/","name":"La Teva Estrella","alternateName":"La Teva Estrella · Astrologia psicològica en català","inLanguage":"ca","publisher":{"@id":"https://latevaestrella.cat/#org"}},
+ {"@type":"Organization","@id":"https://latevaestrella.cat/#org","name":"La Teva Estrella","url":"https://latevaestrella.cat/","logo":"https://latevaestrella.cat/logo-sm.png","email":"cristina@latevaestrella.cat","sameAs":["https://www.instagram.com/latevaestrella_cat/"],"founder":{"@id":"https://latevaestrella.cat/#cristina"}},
+ {"@type":"Person","@id":"https://latevaestrella.cat/#cristina","name":"Cristina","jobTitle":"Astròloga","description":"Formada en Pedagogia, Psicologia i Astrologia Psicològica.","image":"https://latevaestrella.cat/cristina.jpg","url":"https://latevaestrella.cat/#sobre-mi","worksFor":{"@id":"https://latevaestrella.cat/#org"},"sameAs":["https://www.instagram.com/latevaestrella_cat/"],"knowsLanguage":"ca"},
+ {"@type":"Blog","@id":"https://latevaestrella.cat/#blog","url":"https://latevaestrella.cat/","name":"La Teva Estrella · Blog d'Astrologia Psicològica","inLanguage":"ca","author":{"@id":"https://latevaestrella.cat/#cristina"},"publisher":{"@id":"https://latevaestrella.cat/#org"}}
+]}
+</script>
+<!-- seo:end -->
 <meta name="theme-color" content="#18204f">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
 <meta property="og:site_name" content="La Teva Estrella">
-<meta property="og:title" content="La Teva Estrella · Blog d'Astrologia Psicològica">
-<meta property="og:description" content="Coneix-te a través de la teva carta natal. Un article nou cada dijous.">
-<meta property="og:url" content="https://latevaestrella.cat/">
 <meta property="og:image" content="https://latevaestrella.cat/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://latevaestrella.cat/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -69,8 +79,8 @@ nav a:hover{opacity:1}
 @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
 .hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:110px 0 120px}
 .eyebrow{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--mustard)}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.6vw,4.9rem);line-height:1.04;margin:18px 0 24px}
-.hero h1 em{color:var(--lilac)}
+.hero h1,.hero p.h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.6vw,4.9rem);line-height:1.04;margin:18px 0 24px;max-width:none;color:#fff}
+.hero h1 em,.hero p.h1 em{color:var(--lilac)}
 .hero p{font-size:1.12rem;max-width:520px;color:rgba(255,255,255,.78)}
 .hero-cta{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;text-decoration:none;font-size:.95rem;letter-spacing:.04em;transition:transform .2s, box-shadow .2s;border:0;cursor:pointer;font-family:var(--sans)}
@@ -112,6 +122,7 @@ section{padding:110px 0;scroll-margin-top:76px}
 .card h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.18;color:var(--night);margin:14px 0 12px}
 .card p{color:var(--muted);font-size:.96rem;flex:1}
 .card.hide{display:none}
+a.card{text-decoration:none;color:inherit}
 .art{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .art svg{width:58%;max-width:230px;height:auto;position:relative}
 .art svg.full{position:absolute;inset:0;width:100%;height:100%;max-width:none}
@@ -232,7 +243,7 @@ footer a:hover{color:#fff}
   <div class="stars" id="stars"></div>
   <div class="wrap hero-inner">
     <div>
-      <span class="eyebrow">Astrologia Psicològica · per Cristina</span>
+      <span class="eyebrow">Astrologia Psicològica en català · per Cristina</span>
       <h1>Coneix-te des d'un lloc <em>diferent</em>.</h1>
       <p>La teva carta natal és com una empremta digital: única i irrepetible. Aquí comparteixo el llenguatge simbòlic de l'astrologia per mirar-te amb més comprensió i viure segons la teva pròpia essència.</p>
       <div class="hero-cta">
@@ -587,6 +598,10 @@ const VISIBLE = () => POSTS;
 // Categories (filtres i etiquetes): amagades fins que hi hagi prou articles. Posa-ho a true per tornar-les a mostrar.
 const SHOW_CATS = false;
 const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+// A latevaestrella.cat cada article té la seva pròpia adreça (/id/, generada per tools/build.py); a la preview es fa servir #id.
+const PRETTY = location.hostname === 'latevaestrella.cat';
+const PAGE_POST = document.documentElement.dataset.post || '';
+const postUrl = id => PRETTY ? '/' + id + '/' : '#' + id;
 const art = p => `<div class="art" style="background:${BG[p.ill]}">${ILL[p.ill]}</div>`;
 
 function render(){
@@ -596,7 +611,7 @@ function render(){
   const rest = VISIBLE();
   document.getElementById('featured').innerHTML = '';
   document.getElementById('grid').innerHTML = rest.map(p=>`
-    <div class="card card-item" data-cat="${p.cat}" onclick="openReader('${p.id}')">
+    <a class="card card-item" href="${postUrl(p.id)}" data-cat="${p.cat}" onclick="event.preventDefault();openReader('${p.id}')">
       ${art(p)}
       <div class="body">
         ${SHOW_CATS ? `<span class="badge">${p.cat}</span>` : ''}
@@ -604,7 +619,7 @@ function render(){
         <p>${p.excerpt}</p>
         <div class="meta">${p.date} · ${p.min} min</div>
       </div>
-    </div>`).join('');
+    </a>`).join('');
 }
 render();
 
@@ -627,6 +642,8 @@ function gc(path, title){
 }
 if(GC_ON){
   window.goatcounter = { endpoint: 'https://lte-blog.goatcounter.com/count' };
+  // A la pàgina pròpia d'un article la visita compta com a inici + /article/id, igual que abans amb #id
+  if(PAGE_POST) window.goatcounter.path = '/';
   const sc = document.createElement('script');
   sc.async = true; sc.src = 'https://gc.zgo.at/count.js';
   sc.onload = () => { const t = setInterval(() => { if(window.goatcounter.count){ clearInterval(t); gcQueue.splice(0).forEach(f => f()); } }, 200); setTimeout(() => clearInterval(t), 10000); };
@@ -649,18 +666,19 @@ function openReader(id, fromHash){
   document.getElementById('r-body').innerHTML = p.body;
   const r = document.getElementById('reader'); r.classList.add('open'); r.scrollTop = 0;
   document.body.style.overflow='hidden';
-  if(!fromHash && location.hash!=='#'+id) history.replaceState(null,'','#'+id);
+  if(!fromHash && location.hash!=='#'+id && location.pathname!=='/'+id+'/') history.replaceState(null,'',postUrl(id));
   gc('/article/' + p.id, p.title);
 }
 function closeReader(){
   document.getElementById('reader').classList.remove('open');
   document.body.style.overflow='';
-  if(POSTS.some(p=>'#'+p.id===location.hash)) history.replaceState(null,'','#blog');
+  if(POSTS.some(p=>'#'+p.id===location.hash || location.pathname==='/'+p.id+'/')) history.replaceState(null,'',PRETTY ? '/#blog' : '#blog');
 }
 document.getElementById('reader').addEventListener('click', e=>{ if(e.target.id==='reader') closeReader(); });
 document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeReader(); });
 function fromHash(){ const id = location.hash.slice(1); if(POSTS.some(p=>p.id===id)) openReader(id,true); }
 window.addEventListener('hashchange', fromHash); fromHash();
+if(PAGE_POST) openReader(PAGE_POST, true);
 
 /* stars */
 const s = document.getElementById('stars');
